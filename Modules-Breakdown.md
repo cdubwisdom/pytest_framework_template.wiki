@@ -17,5 +17,5 @@
 ### The settings.py is used to keep track of all variables needed for testing such as directory and urls.
 
 ## Build
-###Build script to run test suite from a command line and generate reports
-###Requires Andaconda or Miniconda to be installed and added to the PATH_VARIABLES 
+### Build script to run test suite from a command line and generate reports
+### Requires Andaconda or Miniconda to be installed and added to the PATH_VARIABLES 
