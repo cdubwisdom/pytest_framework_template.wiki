@@ -1,7 +1,7 @@
 # Modules Breakdown
 ## Fixtures
 ### Constants is as the name applies. A place to store variables that are used throught the test suite
-### Fixtures contains the functions that assist in finding and manipulating web elements
+### [Fixtures](https://github.com/cdubwisdom/pytest_framework_template/wiki/Fixtures): contains the functions that assist in finding and manipulating web elements
 
 ## Helpers
 ### Empty folder that would store classes and functions to help generate or store data
