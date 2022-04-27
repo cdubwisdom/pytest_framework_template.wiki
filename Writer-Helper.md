@@ -1,5 +1,5 @@
 # Writer Helper
-With in the tests folder is the writer_helper.py file. This file contains a class that's only purpose is to make writing new test methods easier.
+With in the tests folder is the [writer_helper.py](https://github.com/cdubwisdom/pytest_framework_template/blob/main/scr/tests/writer_helper.py) file. This file contains a class that's only purpose is to make writing new test methods easier.
 
 Pytest does not require test classes to inherent any Base Test class. Fixtures replace the need for such things. A drawback to this is that when developing new test methods, the test class that contains them does not have access to the Page Objects. Without this recall the IDE can not suggest or autocomplete the methods in those objects.
 
